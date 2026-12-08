@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:07:47.808Z",
+  "generatedAt": "2026-12-08T01:13:30.463Z",
   "daysAhead": 90,
   "groupCount": 22,
   "groups": [
@@ -144,7 +144,7 @@
       "groupSlug": "owasp-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-07T06:14:00.567Z",
+      "scrapedAt": "2026-12-08T01:20:36.292Z",
       "category": "Security / DevSecOps",
       "categoryEmoji": "🛡️",
       "matchedCategories": [
@@ -167,6 +167,44 @@
       "score": 53
     },
     {
+      "id": "317733844",
+      "title": "FREE Isovalent CKNE Mock Exam AMER (Dec 9th 2026, 11am-12.30pm PST)",
+      "description": "**Virtual** registration **=>** [https://ksug.ai/ai-09dec26](https://ksug.ai/ai-09dec26) **<=** **Note:** we’re moving from Meetup to **[KSUG.AI](https://",
+      "startDate": "2026-12-09T19:00:00.000Z",
+      "location": "TBC",
+      "rsvpCount": 2,
+      "isOnline": true,
+      "eventUrl": "https://www.meetup.com/ksug-uk2/events/317733844/",
+      "groupUrl": "https://www.meetup.com/london-microservices/",
+      "groupSlug": "london-microservices",
+      "groupName": "Meetup",
+      "source": "public Meetup page",
+      "scrapedAt": "2026-12-08T01:17:29.282Z",
+      "category": "Other",
+      "categoryEmoji": "📌",
+      "matchedCategories": [],
+      "score": 0
+    },
+    {
+      "id": "317733799",
+      "title": "FREE Isovalent CKNE Mock Exam EMEA (10th Dec 2026, 10am-11.30am CET)",
+      "description": "**Virtual** registration **=>** [https://ksug.ai/ai-10dec26](https://ksug.ai/ai-10dec26) **<=** **Note:** we’re moving from Meetup to **[KSUG.AI](https://",
+      "startDate": "2026-12-10T09:00:00.000Z",
+      "location": "TBC",
+      "rsvpCount": 3,
+      "isOnline": true,
+      "eventUrl": "https://www.meetup.com/ksug-uk2/events/317733799/",
+      "groupUrl": "https://www.meetup.com/london-microservices/",
+      "groupSlug": "london-microservices",
+      "groupName": "Meetup",
+      "source": "public Meetup page",
+      "scrapedAt": "2026-12-08T01:17:31.228Z",
+      "category": "Other",
+      "categoryEmoji": "📌",
+      "matchedCategories": [],
+      "score": 0
+    },
+    {
       "id": "317192141",
       "title": "Building your AI software factory",
       "description": "Join Matar Peles, Field CTO at Port, to explore how enterprises build their AI software factory, starting from building a strong foundation with governed a",
@@ -179,7 +217,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-07T06:11:37.635Z",
+      "scrapedAt": "2026-12-08T01:17:56.797Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -194,6 +232,86 @@
       "score": 36
     },
     {
+      "id": "317728036",
+      "title": "Cloud Native & AI Meetup @ Virtual 15th Dec 2026",
+      "description": "**Virtual** registration **=>** [https://ksug.ai/ai-15dec26](https://ksug.ai/ai-15dec26) **<=** **Note:** we’re moving from Meetup to **[KSUG.AI](https://",
+      "startDate": "2026-12-15T07:00:00.000Z",
+      "location": "TBC",
+      "rsvpCount": 15,
+      "isOnline": true,
+      "eventUrl": "https://www.meetup.com/ksug-uk2/events/317728036/",
+      "groupUrl": "https://www.meetup.com/london-microservices/",
+      "groupSlug": "london-microservices",
+      "groupName": "Meetup",
+      "source": "public Meetup page",
+      "scrapedAt": "2026-12-08T01:17:33.086Z",
+      "category": "Cloud / Platform / DevOps",
+      "categoryEmoji": "☁️",
+      "matchedCategories": [
+        {
+          "name": "Cloud / Platform / DevOps",
+          "emoji": "☁️",
+          "hits": [
+            "cloud"
+          ]
+        },
+        {
+          "name": "Kubernetes / Cloud Native",
+          "emoji": "☸️",
+          "hits": [
+            "cloud native"
+          ]
+        }
+      ],
+      "score": 36
+    },
+    {
+      "id": "317554510",
+      "title": "Beyond glue scripts: Orchestrating TF, Ansible, K8s & self-service infra",
+      "description": "Every platform team already has the tools: Terraform for infrastructure, Ansible for configuration, Docker and Kubernetes for workloads, Prometheus and Gra",
+      "startDate": "2026-12-15T18:00:00.000Z",
+      "location": "TBC",
+      "rsvpCount": null,
+      "isOnline": true,
+      "eventUrl": "https://www.meetup.com/platform-engineers-london/events/317554510/",
+      "groupUrl": "https://www.meetup.com/platform-engineers-london/",
+      "groupSlug": "platform-engineers-london",
+      "groupName": "Meetup",
+      "source": "public Meetup page",
+      "scrapedAt": "2026-12-08T01:17:58.617Z",
+      "category": "Cloud / Platform / DevOps",
+      "categoryEmoji": "☁️",
+      "matchedCategories": [
+        {
+          "name": "Cloud / Platform / DevOps",
+          "emoji": "☁️",
+          "hits": [
+            "platform",
+            "infrastructure",
+            "terraform",
+            "ansible"
+          ]
+        },
+        {
+          "name": "Kubernetes / Cloud Native",
+          "emoji": "☸️",
+          "hits": [
+            "kubernetes",
+            "k8s",
+            "docker"
+          ]
+        },
+        {
+          "name": "Observability / SRE",
+          "emoji": "📈",
+          "hits": [
+            "prometheus"
+          ]
+        }
+      ],
+      "score": 60
+    },
+    {
       "id": "311927084",
       "title": "AWS User Group UK Meetup #81",
       "description": "Welcome to our December event. Let's wrap up the year with good vibes and great people! Join us for a relaxed Holiday Social - no talks, no slides (well",
@@ -206,7 +324,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-07T06:09:12.502Z",
+      "scrapedAt": "2026-12-08T01:15:04.111Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -254,7 +372,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-07T06:11:41.191Z",
+      "scrapedAt": "2026-12-08T01:18:00.554Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -281,7 +399,7 @@
       "groupSlug": "vibe-coding-collective",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-07T06:12:04.925Z",
+      "scrapedAt": "2026-12-08T01:18:28.665Z",
       "category": "Social / Community",
       "categoryEmoji": "🍻",
       "matchedCategories": [
@@ -308,7 +426,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-07T06:09:33.186Z",
+      "scrapedAt": "2026-12-08T01:15:43.683Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -337,6 +455,33 @@
       "score": 41
     },
     {
+      "id": "317658384",
+      "title": "AWS User Group UK Meetup #82",
+      "description": "Welcome to our January event. This is a holding page, details will be updated around 6 weeks prior to the event. A big thank you to our sponsor [UBDS Dig",
+      "startDate": "2027-01-20T18:00:00.000Z",
+      "location": "AutogenAI, 123 Pentonville Rd, London N1 9LG, UK, London, 17, London, 17, gb",
+      "rsvpCount": null,
+      "isOnline": true,
+      "eventUrl": "https://www.meetup.com/awsuguk/events/317658384/",
+      "groupUrl": "https://www.meetup.com/awsuguk/",
+      "groupSlug": "awsuguk",
+      "groupName": "Meetup",
+      "source": "public Meetup page",
+      "scrapedAt": "2026-12-08T01:15:06.155Z",
+      "category": "Cloud / Platform / DevOps",
+      "categoryEmoji": "☁️",
+      "matchedCategories": [
+        {
+          "name": "Cloud / Platform / DevOps",
+          "emoji": "☁️",
+          "hits": [
+            "aws"
+          ]
+        }
+      ],
+      "score": 41
+    },
+    {
       "id": "317168747",
       "title": "AI & Cloud London, February 2027",
       "description": "Hi folks! Welcome to our February AI & Cloud London meetup! Join us to hear from our three great speakers and network with your fellow techies over pizza",
@@ -349,7 +494,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-07T06:09:35.014Z",
+      "scrapedAt": "2026-12-08T01:15:45.549Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -390,7 +535,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-07T06:11:42.944Z",
+      "scrapedAt": "2026-12-08T01:18:03.267Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -425,7 +570,7 @@
       "groupSlug": "aws-london-well-architected-user-group",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-07T06:14:44.851Z",
+      "scrapedAt": "2026-12-08T01:21:26.785Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -440,14 +585,5 @@
       "score": 41
     }
   ],
-  "errors": [
-    {
-      "url": "https://www.meetup.com/grafana-and-friends-london/events/315988108/",
-      "message": "HTTP 503"
-    },
-    {
-      "url": "https://www.meetup.com/platform-engineers-london/events/317554510/",
-      "message": "HTTP 502"
-    }
-  ]
+  "errors": []
 }
