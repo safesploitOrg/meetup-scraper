@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:34:08.046Z",
+  "generatedAt": "2026-12-10T02:22:09.167Z",
   "daysAhead": 90,
   "groupCount": 22,
   "groups": [
@@ -132,73 +132,19 @@
   ],
   "events": [
     {
-      "id": "317560325",
-      "title": "OWASP AI & Agentic Security Summit - Register on Luma",
-      "description": "Register here: https://luma.com/cyc69yq9 ## OWASP GeAI Project Agentic AI Security Summit Europe, 2026 Join OWASP GenAI Security Project leaders, researc",
-      "startDate": "2026-12-09T10:00:00.000Z",
-      "location": "Crowne Plaza Docklands, Royal Victoria Dock, Western Gateway, London E16 1AL, UK, London, 17, London, 17, gb",
-      "rsvpCount": null,
-      "isOnline": true,
-      "eventUrl": "https://www.meetup.com/owasp-london/events/317560325/",
-      "groupUrl": "https://www.meetup.com/owasp-london/",
-      "groupSlug": "owasp-london",
-      "groupName": "Meetup",
-      "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:40:49.454Z",
-      "category": "Security / DevSecOps",
-      "categoryEmoji": "🛡️",
-      "matchedCategories": [
-        {
-          "name": "Security / DevSecOps",
-          "emoji": "🛡️",
-          "hits": [
-            "security",
-            "owasp"
-          ]
-        },
-        {
-          "name": "Professional / Conference",
-          "emoji": "💼",
-          "hits": [
-            "summit"
-          ]
-        }
-      ],
-      "score": 53
-    },
-    {
-      "id": "317733844",
-      "title": "FREE Isovalent CKNE Mock Exam AMER (Dec 9th 2026, 11am-12.30pm PST)",
-      "description": "**Virtual** registration **=>** [https://ksug.ai/ai-09dec26](https://ksug.ai/ai-09dec26) **<=** **Note:** we’re moving from Meetup to **[KSUG.AI](https://",
-      "startDate": "2026-12-09T19:00:00.000Z",
-      "location": "TBC",
-      "rsvpCount": 2,
-      "isOnline": true,
-      "eventUrl": "https://www.meetup.com/ksug-uk2/events/317733844/",
-      "groupUrl": "https://www.meetup.com/london-microservices/",
-      "groupSlug": "london-microservices",
-      "groupName": "Meetup",
-      "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:37:59.901Z",
-      "category": "Other",
-      "categoryEmoji": "📌",
-      "matchedCategories": [],
-      "score": 0
-    },
-    {
       "id": "317733799",
       "title": "FREE Isovalent CKNE Mock Exam EMEA (10th Dec 2026, 10am-11.30am CET)",
       "description": "**Virtual** registration **=>** [https://ksug.ai/ai-10dec26](https://ksug.ai/ai-10dec26) **<=** **Note:** we’re moving from Meetup to **[KSUG.AI](https://",
       "startDate": "2026-12-10T09:00:00.000Z",
       "location": "TBC",
-      "rsvpCount": 3,
+      "rsvpCount": 4,
       "isOnline": true,
       "eventUrl": "https://www.meetup.com/ksug-uk2/events/317733799/",
       "groupUrl": "https://www.meetup.com/london-microservices/",
       "groupSlug": "london-microservices",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:38:03.295Z",
+      "scrapedAt": "2026-12-10T02:25:50.375Z",
       "category": "Other",
       "categoryEmoji": "📌",
       "matchedCategories": [],
@@ -217,7 +163,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:38:25.433Z",
+      "scrapedAt": "2026-12-10T02:26:17.407Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -244,7 +190,7 @@
       "groupSlug": "london-microservices",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:38:05.087Z",
+      "scrapedAt": "2026-12-10T02:25:52.702Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -278,7 +224,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:38:27.152Z",
+      "scrapedAt": "2026-12-10T02:26:19.312Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -324,7 +270,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:35:52.379Z",
+      "scrapedAt": "2026-12-10T02:23:38.385Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -372,7 +318,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:38:28.850Z",
+      "scrapedAt": "2026-12-10T02:26:21.285Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -399,7 +345,7 @@
       "groupSlug": "vibe-coding-collective",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:38:35.487Z",
+      "scrapedAt": "2026-12-10T02:26:46.231Z",
       "category": "Social / Community",
       "categoryEmoji": "🍻",
       "matchedCategories": [
@@ -426,7 +372,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:36:07.904Z",
+      "scrapedAt": "2026-12-10T02:24:12.911Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -467,7 +413,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:35:54.287Z",
+      "scrapedAt": "2026-12-10T02:23:40.190Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -494,7 +440,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:36:09.648Z",
+      "scrapedAt": "2026-12-10T02:24:15.029Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -535,7 +481,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:38:30.550Z",
+      "scrapedAt": "2026-12-10T02:26:23.113Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -570,7 +516,7 @@
       "groupSlug": "aws-london-well-architected-user-group",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-09T09:41:32.663Z",
+      "scrapedAt": "2026-12-10T02:29:26.920Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -585,14 +531,5 @@
       "score": 41
     }
   ],
-  "errors": [
-    {
-      "url": "https://www.meetup.com/devsecops-london-gathering/events/315328305/",
-      "message": "HTTP 502"
-    },
-    {
-      "url": "https://www.meetup.com/hackernewslondon/",
-      "message": "This operation was aborted"
-    }
-  ]
+  "errors": []
 }
