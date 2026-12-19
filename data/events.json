@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:49:18.419Z",
+  "generatedAt": "2026-12-19T16:29:45.632Z",
   "daysAhead": 90,
   "groupCount": 22,
   "groups": [
@@ -132,6 +132,33 @@
   ],
   "events": [
     {
+      "id": "317883834",
+      "title": "FREE 4-Hour Claude 101 Workshop",
+      "description": "**Virtual** registration **=>** [https://ksug.ai/ai-19dec26](https://ksug.ai/ai-19dec26) **<=** **Note:** we’re moving from Meetup to [KSUG.AI events](htt",
+      "startDate": "2026-12-19T15:00:00.000Z",
+      "location": "TBC",
+      "rsvpCount": 20,
+      "isOnline": true,
+      "eventUrl": "https://www.meetup.com/ksug-uk2/events/317883834/",
+      "groupUrl": "https://www.meetup.com/london-microservices/",
+      "groupSlug": "london-microservices",
+      "groupName": "Meetup",
+      "source": "public Meetup page",
+      "scrapedAt": "2026-12-19T16:33:20.538Z",
+      "category": "Professional / Conference",
+      "categoryEmoji": "💼",
+      "matchedCategories": [
+        {
+          "name": "Professional / Conference",
+          "emoji": "💼",
+          "hits": [
+            "workshop"
+          ]
+        }
+      ],
+      "score": 40
+    },
+    {
       "id": "317513194",
       "title": "Vibe Coding Together | New Year Resolutions",
       "description": "**Details 🚀** ​This is a social event where we use AI to quickly turn fun ideas into real apps. Whether you’re an experienced developer or have never wri",
@@ -144,7 +171,7 @@
       "groupSlug": "vibe-coding-collective",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-19T03:53:28.185Z",
+      "scrapedAt": "2026-12-19T16:34:05.448Z",
       "category": "Social / Community",
       "categoryEmoji": "🍻",
       "matchedCategories": [
@@ -171,7 +198,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-19T03:51:13.778Z",
+      "scrapedAt": "2026-12-19T16:31:43.918Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -212,7 +239,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-19T03:50:42.991Z",
+      "scrapedAt": "2026-12-19T16:31:12.625Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -239,7 +266,7 @@
       "groupSlug": "stripe-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-19T03:55:40.778Z",
+      "scrapedAt": "2026-12-19T16:36:23.262Z",
       "category": "Other",
       "categoryEmoji": "📌",
       "matchedCategories": [],
@@ -258,7 +285,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-19T03:51:15.302Z",
+      "scrapedAt": "2026-12-19T16:31:45.733Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -299,7 +326,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-19T03:53:05.602Z",
+      "scrapedAt": "2026-12-19T16:33:42.757Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -334,7 +361,7 @@
       "groupSlug": "aws-london-well-architected-user-group",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-19T03:56:04.045Z",
+      "scrapedAt": "2026-12-19T16:36:44.898Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -361,7 +388,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-19T03:50:44.515Z",
+      "scrapedAt": "2026-12-19T16:31:14.380Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
