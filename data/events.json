@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:54:55.641Z",
+  "generatedAt": "2026-12-21T20:46:16.509Z",
   "daysAhead": 90,
   "groupCount": 22,
   "groups": [
@@ -132,6 +132,25 @@
   ],
   "events": [
     {
+      "id": "317907416",
+      "title": "FREE 3-Hour AI Monetisation Bonus Session",
+      "description": "**Virtual** registration **=>** [https://ksug.ai/ai-21dec26](https://ksug.ai/ai-21dec26) **<=** **Note:** we're consolidating our Meetup groups, please st",
+      "startDate": "2026-12-21T15:00:00.000Z",
+      "location": "TBC",
+      "rsvpCount": 6,
+      "isOnline": true,
+      "eventUrl": "https://www.meetup.com/ksug-emea/events/317907416/",
+      "groupUrl": "https://www.meetup.com/london-microservices/",
+      "groupSlug": "london-microservices",
+      "groupName": "Meetup",
+      "source": "public Meetup page",
+      "scrapedAt": "2026-12-21T20:49:46.041Z",
+      "category": "Other",
+      "categoryEmoji": "📌",
+      "matchedCategories": [],
+      "score": 0
+    },
+    {
       "id": "317513194",
       "title": "Vibe Coding Together | New Year Resolutions",
       "description": "**Details 🚀** ​This is a social event where we use AI to quickly turn fun ideas into real apps. Whether you’re an experienced developer or have never wri",
@@ -144,7 +163,7 @@
       "groupSlug": "vibe-coding-collective",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-21T03:59:15.142Z",
+      "scrapedAt": "2026-12-21T20:50:31.055Z",
       "category": "Social / Community",
       "categoryEmoji": "🍻",
       "matchedCategories": [
@@ -171,7 +190,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-21T03:56:54.722Z",
+      "scrapedAt": "2026-12-21T20:48:13.861Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -202,7 +221,7 @@
     {
       "id": "317658384",
       "title": "AWS User Group UK Meetup #82",
-      "description": "Welcome to our January event. This is a holding page, details will be updated around 6 weeks prior to the event. A big thank you to our sponsor [UBDS Dig",
+      "description": "Welcome to our January event, and to our usual AWS re:Invent recap. A big thank you to our sponsor [UBDS Digital](https://rebrand.ly/ubdsdigital) re:Inve",
       "startDate": "2027-01-20T18:00:00.000Z",
       "location": "AutogenAI, 123 Pentonville Rd, London N1 9LG, UK, London, 17, London, 17, gb",
       "rsvpCount": null,
@@ -212,7 +231,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-21T03:56:22.254Z",
+      "scrapedAt": "2026-12-21T20:48:01.124Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -239,7 +258,7 @@
       "groupSlug": "stripe-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-21T04:01:29.384Z",
+      "scrapedAt": "2026-12-21T20:52:52.226Z",
       "category": "Other",
       "categoryEmoji": "📌",
       "matchedCategories": [],
@@ -258,7 +277,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-21T03:56:56.451Z",
+      "scrapedAt": "2026-12-21T20:48:15.605Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -299,7 +318,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-21T03:58:50.979Z",
+      "scrapedAt": "2026-12-21T20:50:07.381Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -334,7 +353,7 @@
       "groupSlug": "aws-london-well-architected-user-group",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-21T04:01:50.378Z",
+      "scrapedAt": "2026-12-21T20:53:15.054Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -361,7 +380,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-21T03:56:24.023Z",
+      "scrapedAt": "2026-12-21T20:48:03.090Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
