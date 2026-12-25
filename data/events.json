@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:36:14.622Z",
+  "generatedAt": "2026-12-25T18:18:18.854Z",
   "daysAhead": 90,
   "groupCount": 22,
   "groups": [
@@ -144,7 +144,7 @@
       "groupSlug": "vibe-coding-collective",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-25T04:40:31.726Z",
+      "scrapedAt": "2026-12-25T18:22:45.308Z",
       "category": "Social / Community",
       "categoryEmoji": "🍻",
       "matchedCategories": [
@@ -171,7 +171,7 @@
       "groupSlug": "london-microservices",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-25T04:39:45.302Z",
+      "scrapedAt": "2026-12-25T18:21:58.487Z",
       "category": "Kubernetes / Cloud Native",
       "categoryEmoji": "☸️",
       "matchedCategories": [
@@ -198,7 +198,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-25T04:38:11.987Z",
+      "scrapedAt": "2026-12-25T18:20:20.994Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -239,7 +239,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-25T04:37:40.546Z",
+      "scrapedAt": "2026-12-25T18:20:06.991Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -266,7 +266,7 @@
       "groupSlug": "stripe-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-25T04:42:48.321Z",
+      "scrapedAt": "2026-12-25T18:25:06.826Z",
       "category": "Other",
       "categoryEmoji": "📌",
       "matchedCategories": [],
@@ -285,7 +285,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-25T04:38:13.766Z",
+      "scrapedAt": "2026-12-25T18:20:22.798Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -326,7 +326,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-25T04:40:08.512Z",
+      "scrapedAt": "2026-12-25T18:22:39.793Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -361,7 +361,7 @@
       "groupSlug": "aws-london-well-architected-user-group",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-25T04:43:09.942Z",
+      "scrapedAt": "2026-12-25T18:25:29.958Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -388,7 +388,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-25T04:37:42.433Z",
+      "scrapedAt": "2026-12-25T18:20:08.570Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -403,10 +403,5 @@
       "score": 41
     }
   ],
-  "errors": [
-    {
-      "url": "https://www.meetup.com/platform-engineers-london/events/317191686/",
-      "message": "HTTP 502"
-    }
-  ]
+  "errors": []
 }
