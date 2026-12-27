@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:17:18.179Z",
+  "generatedAt": "2026-12-27T04:15:02.959Z",
   "daysAhead": 90,
   "groupCount": 22,
   "groups": [
@@ -132,25 +132,6 @@
   ],
   "events": [
     {
-      "id": "317963869",
-      "title": "FREE 4-Hour Generative AI Training",
-      "description": "**Virtual** registration **=>** [https://ksug.ai/ai-26dec26](https://ksug.ai/ai-26dec26) **<=** **Note:** we're consolidating our Meetup groups, please st",
-      "startDate": "2026-12-26T15:00:00.000Z",
-      "location": "TBC",
-      "rsvpCount": 3,
-      "isOnline": true,
-      "eventUrl": "https://www.meetup.com/ksug-emea/events/317963869/",
-      "groupUrl": "https://www.meetup.com/london-microservices/",
-      "groupSlug": "london-microservices",
-      "groupName": "Meetup",
-      "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:20:56.197Z",
-      "category": "Other",
-      "categoryEmoji": "📌",
-      "matchedCategories": [],
-      "score": 0
-    },
-    {
       "id": "317513194",
       "title": "Vibe Coding Together | New Year Resolutions",
       "description": "**Details 🚀** ​This is a social event where we use AI to quickly turn fun ideas into real apps. Whether you’re an experienced developer or have never wri",
@@ -163,7 +144,7 @@
       "groupSlug": "vibe-coding-collective",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:21:45.039Z",
+      "scrapedAt": "2026-12-27T04:19:19.063Z",
       "category": "Social / Community",
       "categoryEmoji": "🍻",
       "matchedCategories": [
@@ -190,7 +171,7 @@
       "groupSlug": "london-microservices",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:20:58.007Z",
+      "scrapedAt": "2026-12-27T04:18:31.377Z",
       "category": "Kubernetes / Cloud Native",
       "categoryEmoji": "☸️",
       "matchedCategories": [
@@ -217,7 +198,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:19:18.589Z",
+      "scrapedAt": "2026-12-27T04:16:58.760Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -258,7 +239,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:19:05.859Z",
+      "scrapedAt": "2026-12-27T04:16:46.419Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -285,7 +266,7 @@
       "groupSlug": "stripe-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:24:09.719Z",
+      "scrapedAt": "2026-12-27T04:21:36.125Z",
       "category": "Other",
       "categoryEmoji": "📌",
       "matchedCategories": [],
@@ -304,7 +285,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:19:20.388Z",
+      "scrapedAt": "2026-12-27T04:17:00.496Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -345,7 +326,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:21:21.834Z",
+      "scrapedAt": "2026-12-27T04:18:54.918Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -380,7 +361,7 @@
       "groupSlug": "aws-london-well-architected-user-group",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:24:31.715Z",
+      "scrapedAt": "2026-12-27T04:21:57.814Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -407,7 +388,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2026-12-26T17:19:07.633Z",
+      "scrapedAt": "2026-12-27T04:16:48.299Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
