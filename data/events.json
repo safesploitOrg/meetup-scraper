@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:18:53.914Z",
+  "generatedAt": "2027-01-01T19:25:41.648Z",
   "daysAhead": 90,
   "groupCount": 22,
   "groups": [
@@ -132,19 +132,46 @@
   ],
   "events": [
     {
+      "id": "318041931",
+      "title": "FREE 3-Hour Claude 101 Workshop",
+      "description": "**Virtual** registration **=>** [https://ksug.ai/ai-021jan27](https://ksug.ai/ai-021jan27) **<=** **Note:** we're consolidating our Meetup groups, please",
+      "startDate": "2027-01-02T10:00:00.000Z",
+      "location": "TBC",
+      "rsvpCount": 14,
+      "isOnline": true,
+      "eventUrl": "https://www.meetup.com/ksug-emea/events/318041931/",
+      "groupUrl": "https://www.meetup.com/london-microservices/",
+      "groupSlug": "london-microservices",
+      "groupName": "Meetup",
+      "source": "public Meetup page",
+      "scrapedAt": "2027-01-01T19:29:40.228Z",
+      "category": "Professional / Conference",
+      "categoryEmoji": "💼",
+      "matchedCategories": [
+        {
+          "name": "Professional / Conference",
+          "emoji": "💼",
+          "hits": [
+            "workshop"
+          ]
+        }
+      ],
+      "score": 32
+    },
+    {
       "id": "317998557",
       "title": "FREE 3-Hour GenAI Training",
       "description": "**Virtual** registration **=>** [https://ksug.ai/ai-02jan27](https://ksug.ai/ai-02jan27) **<=** **Note:** we're consolidating our Meetup groups, please st",
       "startDate": "2027-01-02T15:00:00.000Z",
       "location": "TBC",
-      "rsvpCount": 22,
+      "rsvpCount": 28,
       "isOnline": true,
       "eventUrl": "https://www.meetup.com/ksug-emea/events/317998557/",
       "groupUrl": "https://www.meetup.com/london-microservices/",
       "groupSlug": "london-microservices",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:22:18.999Z",
+      "scrapedAt": "2027-01-01T19:29:43.221Z",
       "category": "Other",
       "categoryEmoji": "📌",
       "matchedCategories": [],
@@ -163,7 +190,7 @@
       "groupSlug": "vibe-coding-collective",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:23:08.735Z",
+      "scrapedAt": "2027-01-01T19:30:15.527Z",
       "category": "Social / Community",
       "categoryEmoji": "🍻",
       "matchedCategories": [
@@ -183,14 +210,14 @@
       "description": "**Virtual** registration **=>** [https://ksug.ai/ai-13jan27](https://ksug.ai/ai-13jan27) **<=** **Note:** we're consolidating our Meetup groups, please st",
       "startDate": "2027-01-13T17:00:00.000Z",
       "location": "TBC",
-      "rsvpCount": 14,
+      "rsvpCount": 15,
       "isOnline": true,
       "eventUrl": "https://www.meetup.com/ksug-emea/events/317915148/",
       "groupUrl": "https://www.meetup.com/london-microservices/",
       "groupSlug": "london-microservices",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:22:20.884Z",
+      "scrapedAt": "2027-01-01T19:29:45.069Z",
       "category": "Kubernetes / Cloud Native",
       "categoryEmoji": "☸️",
       "matchedCategories": [
@@ -217,7 +244,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:20:47.037Z",
+      "scrapedAt": "2027-01-01T19:27:44.255Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -251,14 +278,14 @@
       "description": "**Virtual** registration **=>** [https://ksug.ai/ai-14jan27](https://ksug.ai/ai-14jan27) **<=** **Note:** we're consolidating our Meetup groups, please st",
       "startDate": "2027-01-14T18:00:00.000Z",
       "location": "TBC",
-      "rsvpCount": 9,
+      "rsvpCount": 10,
       "isOnline": true,
       "eventUrl": "https://www.meetup.com/ksug-emea/events/318013316/",
       "groupUrl": "https://www.meetup.com/london-microservices/",
       "groupSlug": "london-microservices",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:22:22.688Z",
+      "scrapedAt": "2027-01-01T19:29:46.826Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -285,7 +312,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:20:21.305Z",
+      "scrapedAt": "2027-01-01T19:27:30.722Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -312,7 +339,7 @@
       "groupSlug": "stripe-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:25:23.381Z",
+      "scrapedAt": "2027-01-01T19:32:31.839Z",
       "category": "Other",
       "categoryEmoji": "📌",
       "matchedCategories": [],
@@ -331,7 +358,7 @@
       "groupSlug": "cloud-native-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:20:48.602Z",
+      "scrapedAt": "2027-01-01T19:27:46.030Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -372,7 +399,7 @@
       "groupSlug": "platform-engineers-london",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:22:46.109Z",
+      "scrapedAt": "2027-01-01T19:29:50.506Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -407,7 +434,7 @@
       "groupSlug": "aws-london-well-architected-user-group",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:25:45.444Z",
+      "scrapedAt": "2027-01-01T19:32:53.590Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
@@ -434,7 +461,7 @@
       "groupSlug": "awsuguk",
       "groupName": "Meetup",
       "source": "public Meetup page",
-      "scrapedAt": "2027-01-01T05:20:22.811Z",
+      "scrapedAt": "2027-01-01T19:27:32.747Z",
       "category": "Cloud / Platform / DevOps",
       "categoryEmoji": "☁️",
       "matchedCategories": [
